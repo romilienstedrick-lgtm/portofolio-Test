@@ -1,0 +1,26 @@
+* {
+    box-sizing: border-box;
+}
+body{
+    min-height: 100vh;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: 'Segoe UI';
+    background-image: linear-gradient(to left, rgb(151, 33, 174), rgb(155, 40, 40));
+}
+
+button {
+    background-image: linear-gradient(to left, rgb(177, 99, 193), rgb(246, 54, 54));
+    color: rgb(255, 255, 255);
+    font-size: 5rem;
+    border-radius: 5%;
+    box-shadow: 1px 2px 5px black;
+}
+
+button:hover .stars{
+    display: block;
+    filter: drop-shadow(0 0 10px #fffdef);
+}

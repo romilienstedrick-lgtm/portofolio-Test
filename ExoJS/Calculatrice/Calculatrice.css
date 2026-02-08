@@ -1,0 +1,83 @@
+body {
+    padding: 0;
+    margin: 0;
+    min-height: 100vh;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: antiquewhite;
+}
+
+section {
+    width: auto;
+    height: auto;
+}
+
+.placement-calculatrice{
+    background-image: linear-gradient(to right, rgb(30, 38, 129), rgb(0, 0, 0));
+    padding: 1rem;
+    border-radius: 15px;
+    height: auto;
+}
+
+.ecran-affichage-calculatrice{
+    background-color: white;
+    height: 4rem;
+    overflow: hidden;
+    width: 20rem;
+    border-radius: 10px;
+    margin-bottom: 1rem;
+    display: flex;
+    justify-content: end;
+    align-items: end;
+    box-shadow: 0px 0px -5px black;
+}
+
+.ecran-affichage-calculatrice p {
+    margin-right: 10px;
+    font-size: 20px;
+}
+
+button{
+    padding: 2rem;
+    border-radius: 15px;
+    border: 0px solid rgb(0, 0, 0);
+    margin: 3px;
+    padding: 2rem;
+    transition: all .2s ease-in-out;
+}
+
+button:hover{
+    transform: scale(1.1);
+}
+
+.premier-ligne, .deuxieme-ligne, .troisieme-ligne, .quatrieme-ligne {
+    margin-bottom: 3px;
+}
+
+#un, #deux, #trois, #quatre, #cinq, #six, #sept, #huit, #neuf, #zero{
+    background-color: bisque;
+}
+
+#clear, #delete, #egalite{
+    background-color: darkgray;
+}
+
+#addition, #soustraction, #division, #multiplication {
+    background-color: rgb(196, 129, 196);
+}
+
+#division{
+    width: 9rem;
+
+}
+
+#egalite{
+    width: 14.5rem;
+    transition: all .2s ease-in-out;
+}
+
+#egalite:hover{
+    transform: scale(1.05);
+}

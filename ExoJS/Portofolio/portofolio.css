@@ -1,0 +1,252 @@
+@font-face {
+    font-family: 'Poppins';
+    src: url(Poppins/Poppins-Light.ttf);
+}
+
+* {
+    font-family: 'Poppins';
+    box-sizing: border-box;
+    font-size: 10px;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    padding: 0;
+    margin: 0;
+    min-height: 100vh;
+    background-image: linear-gradient(to left, #4DD88B, #02BBCF);
+    display: flex;
+    flex-direction: column;
+}
+
+.top-bar {
+    display: flex;
+    min-height: 6rem;
+    justify-content: center;
+    align-items: center;
+    gap: 1rem;
+    flex-wrap: wrap;
+    padding: 1rem;
+}
+
+.top-bar h1 {
+    font-size: clamp(1.5rem, 5vw, 2.5rem);
+    margin: 0.5rem;
+}
+
+#presentation-first {
+    display: inline-block; /* Permet le retour à la ligne tout en gardant un flux inline */
+    white-space: normal; /* Active les sauts de ligne */
+    word-wrap: break-word; /* Casse les mots longs */
+    overflow-wrap: break-word; /* Équivalent moderne */
+    line-height: 1.5; /* Meilleur espacement */
+    max-width: 100%; /* Reste dans le parent */
+}
+
+.iAm {
+    color: #ffffff;
+    font-family: cursive;
+}
+
+.long-text {
+    margin-bottom: 2rem;
+    background-image: url(Paysage.jpg);
+    background-size: cover;
+    background-clip: text;
+    color: transparent;
+    animation: animate 20s linear infinite;
+}
+
+@keyframes animate {
+    to {
+        background-position-x: -500px;
+    }
+}
+
+.long-text p {
+    font-family: cursive;
+    font-size: clamp(1rem, 2.5vw, 1.5rem);
+    font-weight: 100;
+    line-height: 1.6;
+    margin: 0;
+}
+
+.placement {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 2rem;
+    padding: 2rem 1rem;
+}
+
+.second-presentation {
+    max-width: 100%;
+    width: 100%;
+    flex: 1;
+    min-width: 300px;
+    padding: 0 1rem;
+}
+
+.icon {
+    display: flex;
+    justify-content: center;
+    gap: clamp(1.5rem, 3vw, 3rem);
+    margin: 2rem 0;
+    flex-wrap: wrap;
+}
+
+.fa-brands {
+    color: azure;
+    font-size: clamp(2rem, 5vw, 3rem);
+    transition: all .5s ease-in-out;
+    border: #008B88 solid 1px;
+    border-radius: 50%;
+    padding: clamp(0.7rem, 2vw, 1rem);
+    background-color: #008B88;
+    box-shadow: 0px 0px 3px black;
+    cursor: pointer;
+}
+
+.fa-brands:hover {
+    border: #008B88 solid 1px;
+    transition: all .5s ease-in-out;
+    color: #008B88;
+    background-color: #ffffff;
+    animation: rotation 1.5s;
+}
+
+.boutton {
+    display: flex;
+    justify-content: center;
+}
+
+button {
+    color: azure;
+    background-color: #008B88;
+    height: 3rem;
+    border-radius: 1.5rem;
+    width: clamp(200px, 90%, 300px);
+    transition: all 0.5s ease;
+    border: 0px black solid;
+    cursor: pointer;
+    box-shadow: 0px 0px 2px black;
+    font-size: clamp(1rem, 3vw, 1.5rem);
+}
+
+button:hover {
+    transition: all 0.5s ease;
+    color: #008B88;
+    background-color: azure;
+    transform: scale(1.1);
+}
+
+.photo-stedrick {
+    border-radius: 5rem;
+    margin-top: 2rem;
+    height: auto;
+    width: 100%;
+    max-width: 400px;
+    aspect-ratio: 4/5;
+    transition: all .5s ease-in-out;
+    animation: hautBas 3s infinite;
+    flex: 0 1 auto;
+    padding: 0 1rem;
+}
+
+.photo-stedrick:hover {
+    transform: scale(1.1);
+    transition: all .5s ease-in-out;
+}
+
+.photo-stedrick img {
+    border-radius: 1.5rem;
+    box-shadow: 1px 1px 5px black;
+    height: auto;
+    max-width: 100%;
+}
+
+@keyframes hautBas {
+    0% {
+        transform: translateX(0px);
+        transition: all .5s ease-in-out;
+    }
+    50% {
+        transform: translateX(-30px);
+        transition: all .5s ease-in-out;
+    }
+    100% {
+        transform: translateX(0px);
+        transition: all .5s ease-in-out;
+    }
+}
+
+@keyframes rotation {
+    0% {
+        transform: rotate(0deg);
+    }
+    100% {
+        transform: rotate(360deg);
+    }
+}
+
+/* Extra Small Screens */
+@media (max-width: 480px) {
+    .top-bar {
+        padding: 1rem 0.5rem;
+    }
+
+    #presentation-first {
+        font-size: clamp(1.2rem, 4vw, 1.6rem);
+        text-align: center;
+    }
+
+    .placement {
+        flex-direction: column;
+        padding: 1rem 0.5rem;
+    }
+
+    .second-presentation {
+        order: 2;
+        width: 100%;
+    }
+
+    .photo-stedrick {
+        order: 1;
+        max-width: 300px;
+        margin-top: 0;
+    }
+
+    .boutton {
+        width: 100%;
+    }
+
+    button {
+        width: 100%;
+    }
+}
+
+/* Small Screens (Tablets) */
+@media (min-width: 481px) and (max-width: 768px) {
+    .placement {
+        flex-direction: column;
+    }
+
+    .photo-stedrick {
+        max-width: 350px;
+    }
+}
+
+/* Medium Screens and Up */
+@media (min-width: 769px) {
+    .placement {
+        flex-direction: row;
+    }
+
+    .second-presentation {
+        max-width: 600px;
+    }
+}

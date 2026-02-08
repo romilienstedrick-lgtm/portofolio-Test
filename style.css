@@ -1,0 +1,50 @@
+*{
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    list-style-type: none;
+}
+
+body{
+    margin: 0;
+    text-align: center;
+    color: white;
+    min-height: 200vh;
+}
+
+.box{
+    border: 6px solid white;
+    transition: 0.25s ease;
+    background-color: black;
+    padding: 10px;
+}
+
+p{
+    visibility: hidden;
+    width: 240px;
+    margin: 10px auto 0;
+    opacity: 0;
+    transition: .6s;
+    transform: translateX(-200px);
+}
+
+.question-clicked{
+    background-color: rgb(47, 47, 47);
+    border-radius: 30px;
+    border: 6px dashed pink;
+}
+
+.show-response{
+    visibility: visible;
+    opacity : 1;
+    transform: translateX(0px);
+}
+
+.mousemove{
+    height: 50px;
+    width: 50px;
+    border: 2px solid pink;
+    position: absolute;
+    border-radius: 50%;
+    z-index: -1;
+    transform: translate(-50%, -50%);
+}

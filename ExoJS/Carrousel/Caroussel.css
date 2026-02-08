@@ -1,0 +1,19 @@
+.carousel{
+    width: 300px;
+    overflow: hidden;
+    position: relative;
+}
+
+.carousel-track{
+    display: flex;
+    transition: transform 0.4s cubic-bezier(0.39, 0.575, 0.565, 1);
+}
+
+.carousel img{
+    width: 300px;
+    flex-shrink: 0;
+}
+
+#prev, #next {
+    cursor: pointer;
+}

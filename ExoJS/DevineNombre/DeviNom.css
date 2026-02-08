@@ -1,0 +1,35 @@
+body{
+    padding: 0;
+    margin: 0;
+    background-color: darkcyan;
+    min-height: 100vh;
+    font-family: monospace, 'sans-serif';
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+input {
+    height: 30px;
+    border-radius: 3px;
+    color: rgb(0, 0, 0);
+    border: 1px solid black;
+}
+
+button{
+    background-color: #266544;
+    height: 35px;
+    border-radius: 7px;
+    color: aliceblue;
+    border: 1px solid black;
+}
+
+p {
+    color: white;
+}
+
+.active{
+    transition: all .5s ease;
+    transition-delay: 2s;
+}

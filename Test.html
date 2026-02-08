@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Test</title>
+    <link rel="stylesheet" href="test.css">
+</head>
+<body>
+    <div class="first">
+        <div id="second"></div>
+        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" 
+        id="lucide-arrow-left">
+        <path d="m12 19-7-7 7-7"/><path d="M19 12H5"/></svg>
+
+        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+        stroke-width="2" stroke-linecap="round" stroke-linejoin="round" id="lucide-arrow-right">
+        <path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+    </div>
+
+    <script>
+        document.body.onload=function () {
+            nombreImage = 8;
+            positionImage = 0;
+            second = document.getElementById("second");
+            left = document.getElementById("lucide-arrow-left");
+            right = document.getElementById("lucide-arrow-right");
+            second.style.width = (800*nombreImage)+"px";
+            for(i=1; i<=nombreImage; i++) {
+                div = document.createElement("div");
+                div.className = "Photo";
+                div.style.backgroundImage="url('imageTest/im"+i+".jpg')";
+                second.appendChild(div);
+            }
+
+        left.onclick=function(){
+            if (positionImage > -nombreImage + 1) {
+                positionImage--;
+            }
+            second.style.transform="translateX("+positionImage*800+"px)";  
+            }
+
+        right.onclick=function(){
+            if (positionImage<0) {
+                positionImage++;
+            }
+            second.style.transform="translateX("+positionImage*800+"px)";  
+            }
+        }
+    </script>
+</body>
+</html>
